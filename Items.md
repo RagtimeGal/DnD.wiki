@@ -8,6 +8,7 @@ This page contains a list of all the items in the pack in alphabetical order, wi
 * [Computer Chip](https://github.com/RagtimeGal/DnD/wiki/Computer_Chip)
 * [Prehistoric Steak](https://github.com/RagtimeGal/DnD/wiki/Prehistoric_Steak)
 * [Egg](https://github.com/RagtimeGal/DnD/wiki/Egg)
+* [Embryo Needle](https://github.com/RagtimeGal/DnD/wiki/Embryo_Needle)
 * [Fossil](https://github.com/RagtimeGal/DnD/wiki/Fossil)
 * [Frozen Meat](https://github.com/RagtimeGal/DnD/wiki/Frozen_Meat)
 * [Genetic Note/Schematic](https://github.com/RagtimeGal/DnD/wiki/Genetic_Note)
