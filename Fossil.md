@@ -1,14 +1,16 @@
-Fossils are new items found through the process of Paleontology. By mining sand with a brush the player can uncover and collect fossils. Fossils have 5 levels of accuracy, 
+Fossils are new items found through the process of Paleontology. By mining sand with a brush the player can uncover and collect fossils. Fossils have 5 levels of accuracy, shattered, eroded, fractured, cracked, and pristine. In ascending order of accuracy the fossil textures are below, however, pristine fossil textures change depending on the mob the fossil belongs to, see the list of pristine fossils below for those textures.
 
 ![A shattered fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/shattered_fossil.png)
-![A fractured fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/fractured_fossil.png)
 ![An eroded fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/eroded_fossil.png)
+![A fractured fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/fractured_fossil.png)
 ![A cracked fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/cracked_fossil.png)
+
+Fossils are used in the [Extractor](https://github.com/RagtimeGal/DnD/wiki/Extractor) with paper to extract the structure of the fossil into a [Genetic Note/Schematic](https://github.com/RagtimeGal/DnD/wiki/Genetic-Note)
 
 ***
 
 
-# List of entities with Egg Blocks
+# List of Pristine Fossils
 
 This is a comprehensive list of all entities in DnD with fossils. The list also specifies any special information about their fossils.
 
