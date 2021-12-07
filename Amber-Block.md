@@ -13,6 +13,8 @@ Amber Blocks when broken drop a single Amber, however using Fortune can increase
 
 # Budding Amber
 
+![Image of a Budding Amber](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/budding_amber.png)
+
 Budding Amber is a new block that is currently inaccessible. Budding Amber works similarly to Budding Amethyst, however, it places full blocks instead of buds. Budding Amber generates Amber Blocks on its top and bottom randomly. Attempting to break Budding Amber will wield no drops.
 
 
@@ -20,6 +22,8 @@ Budding Amber is a new block that is currently inaccessible. Budding Amber works
 
 
 # Polished Amber
+
+![Image of a Polished Amber](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/polished_amber.png)
 
 Polished Amber is a new decorative building block that serves no function. They can be crafted like so in a Paleontology Table using Amber Blocks:
 
@@ -30,6 +34,8 @@ Polished Amber is a new decorative building block that serves no function. They 
 
 
 # Amber Tiles
+
+![Image of an Amber Tiles](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/amber_tiles.png)
 
 Amber Tiles are a new decorative building block that serves no function. They can be crafted like so in a Paleontology Table using Polished Amber:
 
