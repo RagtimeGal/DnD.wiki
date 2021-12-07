@@ -5,6 +5,7 @@ This page contains a list of all the items in the pack in alphabetical order, wi
 * [Amber Ring](https://github.com/RagtimeGal/DnD/wiki/Amber_Ring)
 * [Brush](https://github.com/RagtimeGal/DnD/wiki/Brush)
 * [Computer Chip](https://github.com/RagtimeGal/DnD/wiki/Computer_Chip)
+* [Prehistoric Steak](https://github.com/RagtimeGal/DnD/wiki/Prehistoric_Steak)
 * [Egg](https://github.com/RagtimeGal/DnD/wiki/Egg)
 * [Fossil](https://github.com/RagtimeGal/DnD/wiki/Fossil)
 * [Frozen Meat](https://github.com/RagtimeGal/DnD/wiki/Frozen_Meat)
