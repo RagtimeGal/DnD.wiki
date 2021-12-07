@@ -1,4 +1,5 @@
 ![Image of a Needle](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/needle.png)
+![Image of a DNA Needle](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/dna_needle.png)
 
 Needles are a new item used to extract DNA from entities. They are crafted in the [Paleontology Table](https://github.com/RagtimeGal/DnD/wiki/Paleontology-Table) like so:
 
