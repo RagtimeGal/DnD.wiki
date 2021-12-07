@@ -1,0 +1,12 @@
+![Render of a Compsognathus](https://github.com/RagtimeGal/DnD/blob/main/other/Renders/compsognathus.png)
+
+Compsognathus are a new non-avian dinosaur entity. The name Compsognathus means "elegant jaw". They stand 1 block tall and 1 block long.
+
+# [Egg]()
+
+![Image of compsognathus egg](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/compsognathus_egg.png)
+![Image of compsognathus egg block](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/compsognathus_egg_block.png)
+
+# [Fossil]()
+
+![Image of compsognathus fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/compsognathus_fossil.png)
