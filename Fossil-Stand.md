@@ -8,7 +8,7 @@ Fossil Stands are a new item used to display fossils the player has collected in
 
 # Recipe
 
-The Fossil Stand is a new item that can be crafted in the [Paleontology Table](https://github.com/RagtimeGal/DnD/wiki/Paleontology-Table) using a [Fossil](https://github.com/RagtimeGal/DnD/wiki/Fossil) or [Frozen Meat](https://github.com/RagtimeGal/DnD/wiki/Frozen-Meat) surrounded by sticks, like so:
+The Fossil Stand can be crafted in the [Paleontology Table](https://github.com/RagtimeGal/DnD/wiki/Paleontology-Table) using any [Fossil](https://github.com/RagtimeGal/DnD/wiki/Fossil) or [Frozen Meat](https://github.com/RagtimeGal/DnD/wiki/Frozen-Meat) surrounded by sticks, like so:
 
 ![Recipe for the Fossil Stand](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/paleontology_table_recipe_fossil_stand.png)
 
