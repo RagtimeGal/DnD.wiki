@@ -33,7 +33,7 @@ Polished Amber is a new decorative building block that serves no function. They 
 ***
 
 
-# Amber Tiles
+# Amber Tile
 
 ![Image of an Amber Tiles](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/amber_tiles.png)
 
