@@ -10,6 +10,7 @@ This page contains a list of all the items in the pack in alphabetical order, wi
 * [Egg](https://github.com/RagtimeGal/DnD/wiki/Egg)
 * [Embryo Needle](https://github.com/RagtimeGal/DnD/wiki/Embryo_Needle)
 * [Fossil](https://github.com/RagtimeGal/DnD/wiki/Fossil)
+* [Fossil Stand](https://github.com/RagtimeGal/DnD/wiki/Fossil_Stand)
 * [Frozen Meat](https://github.com/RagtimeGal/DnD/wiki/Frozen_Meat)
 * [Genetic Note/Schematic](https://github.com/RagtimeGal/DnD/wiki/Genetic_Note)
 * [Monster Vat](https://github.com/RagtimeGal/DnD/wiki/Monster_Vat)
