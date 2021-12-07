@@ -1,8 +1,8 @@
 This page contains a list of all the blocks in the pack in alphabetical order.
 
 # List of Blocks
-* [Amber Block](https://github.com/RagtimeGal/DnD/wiki/Amber-Block#Amber_Block)
-* [Amber Tile](https://github.com/RagtimeGal/DnD/wiki/Amber-Block#Amber_Tile)
+* [Amber Block](https://github.com/RagtimeGal/DnD/wiki/Amber-Block#Amber-Block)
+* [Amber Tile](https://github.com/RagtimeGal/DnD/wiki/Amber-Block#Amber-Tile)
 * [Chiseled Petrified Log](https://github.com/RagtimeGal/DnD/wiki/Petrified-Log#Chiseled_Petrified-Log)
 * [Chiseled Petrified Wood](https://github.com/RagtimeGal/DnD/wiki/Petrified-Log#ChiseledPetrified-Wood)
 * [Cultivator](https://github.com/RagtimeGal/DnD/wiki/Cultivator)
