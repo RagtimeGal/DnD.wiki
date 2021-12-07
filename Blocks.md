@@ -7,6 +7,7 @@ This page contains a list of all the blocks in the pack in alphabetical order.
 * [Chiseled Petrified Log](https://github.com/RagtimeGal/DnD/wiki/Petrified-Log#Chiseled-Petrified-Log)
 * [Chiseled Petrified Wood](https://github.com/RagtimeGal/DnD/wiki/Petrified-Log#Chiseled-Petrified-Wood)
 * [Cultivator](https://github.com/RagtimeGal/DnD/wiki/Cultivator)
+* [Egg Block](https://github.com/RagtimeGal/DnD/wiki/Egg-Block)
 * [Extractor](https://github.com/RagtimeGal/DnD/wiki/Extractor)
 * [Modifier](https://github.com/RagtimeGal/DnD/wiki/Modifier)
 * [Paleontology Table](https://github.com/RagtimeGal/DnD/wiki/Paleontology-Table)
