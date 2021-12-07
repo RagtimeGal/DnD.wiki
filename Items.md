@@ -2,7 +2,6 @@ This page contains a list of all the items in the pack in alphabetical order, wi
 
 # List of Items
 * [Amber](https://github.com/RagtimeGal/DnD/wiki/Amber)
-* [Amber Ring](https://github.com/RagtimeGal/DnD/wiki/Amber-Ring)
 * [Brush](https://github.com/RagtimeGal/DnD/wiki/Brush)
 * [Chisel](https://github.com/RagtimeGal/DnD/wiki/Chisel)
 * [Computer Chip](https://github.com/RagtimeGal/DnD/wiki/Computer-Chip)
