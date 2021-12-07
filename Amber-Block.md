@@ -6,6 +6,8 @@ Amber Blocks are a new decorative building block that can be crafted like so in 
 
 Amber Blocks when broken drop a single Amber, however using Fortune can increase the amount of Amber they drop. Using Silk Touch will give you back the Amber Block.
 
+![Image of an Amber Block](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/amber_block.png)
+
 
 ***
 
