@@ -18,4 +18,4 @@ This page includes lists of all entities in the pack in alphabetical order.
 # List of Misc Entities
 
 * [Paleontologist](https://github.com/RagtimeGal/DnD/wiki/Paleontologist)
-* [Fossil Stand](https://github.com/RagtimeGal/DnD/wiki/Fossil_Stand)
+* [Fossil Stand](https://github.com/RagtimeGal/DnD/wiki/Fossil-Stand)
