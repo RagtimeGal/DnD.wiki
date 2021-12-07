@@ -1,5 +1,8 @@
 Fossils are new items found through the process of Paleontology. By mining sand with a brush the player can uncover and collect fossils. Fossils have 5 levels of accuracy, 
 
+![A shattered fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/shattered_fossil.png)
+![A fractured fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/fractured_fossil.png)
+![An eroded fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/eroded_fossil.png)
 ![A cracked fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/cracked_fossil.png)
 
 ***
