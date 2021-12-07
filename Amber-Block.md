@@ -1,12 +1,12 @@
 # Amber Block
 
+![Image of an Amber Block](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/amber_block.png)
+
 Amber Blocks are a new decorative building block that can be crafted like so in a Paleontology Table using [Amber](https://github.com/RagtimeGal/DnD/wiki/Amber):
 
 ![Image of the Amber Block Recipe](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/paleontology_table_recipe_amber_block.png)
 
 Amber Blocks when broken drop a single Amber, however using Fortune can increase the amount of Amber they drop. Using Silk Touch will give you back the Amber Block.
-
-![Image of an Amber Block](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/amber_block.png)
 
 
 ***
