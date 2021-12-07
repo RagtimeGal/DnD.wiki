@@ -1,4 +1,4 @@
-The Cultivator is a new crafting station and the last one used in the process of bringing back prehistoric flora & fauna. It is used to cultivate DNA into various eggs or embryo needles. DNA of different identifiers become different types of eggs or needles. For instance most mammals, primates, and cetacea output [Embryo Needles](https://github.com/RagtimeGal/DnD/wiki/Embryo_Needle) while most amphibians, insects, birds, and reptiles output [Egg Items](https://github.com/RagtimeGal/DnD/wiki/Egg#Egg-Item). Dinosaurs typically become [Egg Blocks](https://github.com/RagtimeGal/Dinos-n-Dodos/wiki/Egg#Egg-Block).
+The Cultivator is a new crafting station and the last one used in the process of bringing back prehistoric flora & fauna. It is used to cultivate DNA into various eggs or embryo needles. DNA of different identifiers become different types of eggs or needles. For instance, most mammals, primates, and cetacea output [Embryo Needles](https://github.com/RagtimeGal/DnD/wiki/Embryo-Needle) while most amphibians, insects, birds, and reptiles output [Egg Items](https://github.com/RagtimeGal/DnD/wiki/Egg#Egg-Item). Dinosaurs typically become [Egg Blocks](https://github.com/RagtimeGal/DnD/wiki/Egg#Egg-Block).
 
 ![The Cultivator](https://github.com/RagtimeGal/Dinos-n-Dodos/blob/master/other/Images/Wiki/cultivator.png)
 
@@ -8,7 +8,7 @@ The Cultivator is a new crafting station and the last one used in the process of
 
 # Recipe
 
-The Cultivator is crafted like so in the [Paleontology Table](https://github.com/RagtimeGal/Dinos-n-Dodos/wiki/Paleontology-Table):
+The Cultivator is crafted like so in the [Paleontology Table](https://github.com/RagtimeGal/DnD/wiki/Paleontology-Table):
 
 ![The Cultivator Recipe](https://github.com/RagtimeGal/Dinos-n-Dodos/blob/master/other/Images/Wiki/paleontology_table_recipe_cultivator.png)
 
