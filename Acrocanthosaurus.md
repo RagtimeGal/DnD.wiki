@@ -1,6 +1,6 @@
 ![Render of an acrocanthosaurus](https://github.com/RagtimeGal/DnD/blob/main/other/Renders/acrocanthosaurus.png)
 
-acrocanthosaurus are a new non-avian dinosaur entity. The name acrocanthosaurus means "acrocanthosaurus". They stand [height] blocks tall and [length] blocks long.
+Acrocanthosaurus are a new non-avian dinosaur entity. The name Acrocanthosaurus means "high-spined lizard". They stand 3.2 blocks tall and 11 blocks long.
 
 # [Egg]()
 
