@@ -68,7 +68,7 @@ Egg Items are a new item that can be gotten from the [Cultivator](https://github
 
 # List of Custom Entities with Egg Items
 
-## Dodo
+## [Dodo](https://github.com/RagtimeGal/DnD/wiki/Dodo)
 
 ![Image of a Dodo Egg](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/dodo_egg.png)
 
