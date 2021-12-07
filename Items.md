@@ -1,4 +1,4 @@
-This page contains a list of all the items in the pack in alphabetical order, with items such as Dinosaur Eggs being grouped together.
+This page contains a list of all the items in the pack in alphabetical order, with items such as Eggs being grouped together in their page.
 
 # List of Items
 * [Amber](https://github.com/RagtimeGal/DnD/wiki/Amber)
