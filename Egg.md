@@ -61,3 +61,14 @@ Egg Items are a new item that can be gotten from the [Cultivator](https://github
 ## Tropical Fish
 
 ![Image of a Tropical Fish Roe](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/tropical_fish_roe.png)
+
+
+***
+
+
+# List of Custom Entities with Egg Items
+
+## Dodo
+
+![Image of a Dodo Egg](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/dodo_egg.png)
+
