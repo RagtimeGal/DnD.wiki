@@ -42,7 +42,7 @@ Chiseled Petrified Wood are a new decorative building block that serve no functi
 
 # Petrified Planks & Slabs
 
-![Image of a Petrified Plank](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/petrified_plank.png)
+![Image of a Petrified Plank](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/petrified_planks.png)
 ![Image of a Petrified Slab](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/petrified_slab.png)
 
 Petrified Planks & Slabs are new decorative building blocks that serve no function. They can be broken and picked up with any pickaxe. They can be crafted like so in a Paleontology Table:
