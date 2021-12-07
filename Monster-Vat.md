@@ -1,0 +1,1 @@
+![Image of a Monster Vat](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/monster_vat.png)
