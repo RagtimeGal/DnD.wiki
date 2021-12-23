@@ -60,7 +60,7 @@ If your Fossil or Frozen Meat has an accuracy below five then it will give you a
 
 # The Modifier
 
-The Modifier contains the next step for our process, combining Genetic Notes into Genetic Schematics and modifying DNA using Schematics.
+The Modifier contains the next two steps for our process, combining Genetic Notes into Genetic Schematics and modifying DNA using Schematics.
 
 ## Combining Notes into Schematics
 
