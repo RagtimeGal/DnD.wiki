@@ -78,6 +78,24 @@ If your two notes are not of the same structure, identifier, and accuracy they w
 
 ## Modifying DNA using Schematics
 
+Now that you have a Genetic Schematic we can get around to turning that into DNA. To start you're going to need a [Needle](https://github.com/RagtimeGal/DnD/wiki/Needle), which is crafted like such using a glass pane and 4 iron nuggets:
+
+![Needle Recipe](https://github.com/RagtimeGal/DnD/raw/main/other/Images/Wiki/paleontology_table_recipe_needle.png)
+
+To turn our Genetic Schematic into DNA we're going to need DNA of the same identifier. E.G. if your Genetic Schematic has a bird identifier we're going to need DNA with the bird identifier too. This means we'll have to go looking for a bird, like a parrot or chicken, and smack them with our Needle, extracting their DNA into our needle. We'll now have to return to the Extractor and extract the DNA out of the Needle using a glass bottle like such:
+
+![Needle to DNA Recipe](https://github.com/RagtimeGal/DnD/raw/main/other/Images/Wiki/extractor_recipe_needle_to_dna_example.png)
+
+With our newfound DNA we can return to the Modifier and modify the bird DNA using our Genetic Schematic like such:
+
+![Genetic Schematic to DNA Recipe](https://github.com/RagtimeGal/DnD/raw/main/other/Images/Wiki/modifier_recipe_schematic_to_dna_specified.png)
+
 ***
 
 # The Cultivator
+
+Now that we have our prehistoric DNA the final step in the process awaits us, turning the DNA into an Embryo! To do this we will need the Cultivator. Using a bucket of milk and our DNA (Yes, the DNA suddenly transformed from a Concavenator to an Acrocanthosaurus in this image. Don't question it) we can place them into the Cultivator like such to get our output item:
+
+![DNA to Egg](https://github.com/RagtimeGal/DnD/raw/main/other/Images/Wiki/cultivator_recipe_example.png)
+
+And there you have it! You have gone from a measly Fossil or Frozen Meat all the way to an Egg or Embryo!
