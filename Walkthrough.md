@@ -48,9 +48,35 @@ More about how Brushes and Chisels operate can be read on their wiki page, the s
 
 # The Extractor
 
+The next step in our process is extracting the information these precious ancient items give us and turning it into computer data to modify DNA. We can do this using the Extractor by turning Fossils and Frozen Meats into [Genetic Notes/Schematics](https://github.com/RagtimeGal/DnD/wiki/Genetic-Note).
+
+We can turn these ancient items into Genetic Notes/Schematics using this recipe in the Extractor:
+
+![Recipe for Genetic Note](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/extractor_recipe_fossil_to_note.png)
+
+If your Fossil or Frozen Meat has an accuracy below five then it will give you a Genetic Note, however, if its accuracy is five then it will give you a Genetic Schematic. This will be vital for later.
+
 ***
 
 # The Modifier
+
+The Modifier contains the next step for our process, combining Genetic Notes into Genetic Schematics and modifying DNA using Schematics.
+
+## Combining Notes into Schematics
+
+This step can be skipped if your Fossil or Frozen Meat had an accuracy of five and thus gave you a Genetic Schematic, however, if it gave you a Genetic Note then we'll have to keep moving on with this step.
+
+In order for us to modify a DNA into that of one of our ancient organisms, we'll need to convert our Genetic Note into a Genetic Schematic. To do this we'll need two of the exact same Genetic Notes, EG. two [Concavenator](https://github.com/RagtimeGal/DnD/wiki/Concavenator) notes with an accuracy of two. To combine them simply place them into the Modifier like thus:
+
+![Two notes being combined](https://github.com/RagtimeGal/DnD/raw/main/other/Images/Wiki/modifier_recipe_note_plus_note.png)
+
+Alternatively, if your notes both have an accuracy level of four then they will output as a Genetic Schematic, like thus:
+
+![Two notes combining into a schematic](https://github.com/RagtimeGal/DnD/raw/main/other/Images/Wiki/modifier_recipe_note_to_schematic.png)
+
+If your two notes are not of the same structure, identifier, and accuracy they will not combine. Neither will they combine if they are both Genetic Schematics.
+
+## Modifying DNA using Schematics
 
 ***
 
