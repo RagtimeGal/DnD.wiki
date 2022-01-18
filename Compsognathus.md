@@ -2,6 +2,8 @@
 
 Compsognathus are a new non-avian dinosaur entity. The name Compsognathus means "elegant jaw". They stand 1 block tall and 1 block long.
 
+Compsognathus' food item is Raw Pork.
+
 # Related Item
 
 Compsognathus can be bucketed, resulting in the Bucket of Compsognathus item.
