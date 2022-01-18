@@ -2,6 +2,8 @@
 
 Acrocanthosaurus are a new non-avian dinosaur entity. The name Acrocanthosaurus means "high-spined lizard". They stand 3.2 blocks tall and 11 blocks long.
 
+Acrocanthosaurus' food item is Raw Beef.
+
 # Related Item
 
 Acrocanthosaurus drop [Apex Teeth](https://github.com/RagtimeGal/DnD/wiki/Apex-Tooth) when they grow up into adults.
