@@ -2,6 +2,8 @@ This page contains a list of all the items in the pack in alphabetical order, wi
 
 # List of Items
 * [Amber](https://github.com/RagtimeGal/DnD/wiki/Amber)
+* [Ankylosaurid Osteoderm](https://github.com/RagtimeGal/DnD/wiki/Ankylosaurid-Osteoderm)
+* [Apex Tooth](https://github.com/RagtimeGal/DnD/wiki/Apex-Tooth)
 * [Brush](https://github.com/RagtimeGal/DnD/wiki/Brush)
 * [Chisel](https://github.com/RagtimeGal/DnD/wiki/Chisel)
 * [Computer Chip](https://github.com/RagtimeGal/DnD/wiki/Computer-Chip)
@@ -14,5 +16,7 @@ This page contains a list of all the items in the pack in alphabetical order, wi
 * [Genetic Note/Schematic](https://github.com/RagtimeGal/DnD/wiki/Genetic-Note)
 * [Monster Vat](https://github.com/RagtimeGal/DnD/wiki/Monster-Vat)
 * [Needle](https://github.com/RagtimeGal/DnD/wiki/Needle)
+* [Osteoderm Chestplate](https://github.com/RagtimeGal/DnD/wiki/Osteoderm-Chestplate)
 * [Paleontologist Armor](https://github.com/RagtimeGal/DnD/wiki/Paleontology-Armor)
+* [Tooth Club](https://github.com/RagtimeGal/DnD/wiki/Tooth-Club)
 * [Vial of DNA](https://github.com/RagtimeGal/DnD/wiki/Vial-of-DNA)
