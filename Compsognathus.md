@@ -2,6 +2,12 @@
 
 Compsognathus are a new non-avian dinosaur entity. The name Compsognathus means "elegant jaw". They stand 1 block tall and 1 block long.
 
+# Related Item
+
+Compsognathus can be bucketed, resulting in the Bucket of Compsognathus item.
+
+![Image of an Apex Tooth](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/compsognathus_bucket.png)
+
 # [Egg](https://github.com/RagtimeGal/DnD/wiki/Egg-Block)
 
 ![Image of compsognathus egg](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/compsognathus_egg.png)
