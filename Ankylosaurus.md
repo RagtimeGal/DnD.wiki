@@ -2,6 +2,12 @@
 
 Ankylosaurus are a new non-avian dinosaur entity. The name Ankylosaurus means "fused lizard". They stand 2 blocks tall and 7 blocks long.
 
+# Related Item
+
+Ankylosaurus drop [Ankylosaurid Osteoderms](https://github.com/RagtimeGal/DnD/wiki/Ankylosaurid-Osteoderm) when they grow up into adults.
+
+![Image of an Apex Tooth](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/ankylosaurid_osteoderm.png)
+
 # [Egg](https://github.com/RagtimeGal/DnD/wiki/Egg-Block)
 
 ![Image of ankylosaurus egg](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/ankylosaurus_egg.png)
