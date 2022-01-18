@@ -15,6 +15,10 @@ This page includes lists of all entities in the pack in alphabetical order.
 
 * [Dodo](https://github.com/RagtimeGal/DnD/wiki/Dodo)
 
+# List of Mammals
+
+* [Gigantopithecus](https://github.com/RagtimeGal/DnD/wiki/Gigantopithecus)
+
 # List of Misc Entities
 
 * [Paleontologist](https://github.com/RagtimeGal/DnD/wiki/Paleontologist)
