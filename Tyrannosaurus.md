@@ -2,6 +2,8 @@
 
 Tyrannosaurus are a new non-avian dinosaur entity. The name Tyrannosaurus Rex means "tyrant lizard king". They stand 3 blocks tall and 9 blocks long.
 
+Tyrannosaurus' food item is Raw Beef.
+
 # Related Item
 
 Tyrannosaurus drop [Apex Teeth](https://github.com/RagtimeGal/DnD/wiki/Apex-Tooth) when they grow up into adults.
