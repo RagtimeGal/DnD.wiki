@@ -2,6 +2,11 @@
 
 Acrocanthosaurus are a new non-avian dinosaur entity. The name Acrocanthosaurus means "high-spined lizard". They stand 3.2 blocks tall and 11 blocks long.
 
+# Related Item
+
+Acrocanthosaurus drop [Apex Teeth](https://github.com/RagtimeGal/DnD/wiki/Apex-Tooth) when they grow up into adults.
+![Image of an Apex Tooth](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/apex_tooth.png)
+
 # [Egg](https://github.com/RagtimeGal/DnD/wiki/Egg-Block)
 
 ![Image of acrocanthosaurus egg](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/acrocanthosaurus_egg.png)
