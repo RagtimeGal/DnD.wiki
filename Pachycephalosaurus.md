@@ -2,6 +2,8 @@
 
 Pachycephalosaurus are a new non-avian dinosaur entity. The name Pachycephalosaurus means "thick-headed lizard". They stand 1.5 blocks tall and 5 blocks long.
 
+Pachycephalosaurs' food item is Ferns.
+
 # [Egg](https://github.com/RagtimeGal/DnD/wiki/Egg-Block)
 
 ![Image of pachycephalosaurus egg](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/pachycephalosaurus_egg.png)
