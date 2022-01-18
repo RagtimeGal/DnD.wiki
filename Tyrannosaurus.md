@@ -2,6 +2,12 @@
 
 Tyrannosaurus are a new non-avian dinosaur entity. The name Tyrannosaurus Rex means "tyrant lizard king". They stand 3 blocks tall and 9 blocks long.
 
+# Related Item
+
+Tyrannosaurus drop [Apex Teeth](https://github.com/RagtimeGal/DnD/wiki/Apex-Tooth) when they grow up into adults.
+
+![Image of an Apex Tooth](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/apex_tooth.png)
+
 # [Egg](https://github.com/RagtimeGal/DnD/wiki/Egg-Block)
 
 ![Image of tyrannosaurus egg](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/tyrannosaurus_egg.png)
