@@ -2,6 +2,8 @@
 
 Ankylosaurus are a new non-avian dinosaur entity. The name Ankylosaurus means "fused lizard". They stand 2 blocks tall and 7 blocks long.
 
+Ankylosaurus' food item is Ferns.
+
 # Related Item
 
 Ankylosaurus drop [Ankylosaurid Osteoderms](https://github.com/RagtimeGal/DnD/wiki/Ankylosaurid-Osteoderm) when they grow up into adults.
