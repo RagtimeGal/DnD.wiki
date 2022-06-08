@@ -94,7 +94,7 @@ With our newfound DNA we can return to the Modifier and modify the bird DNA usin
 
 # The Cultivator
 
-Now that we have our prehistoric DNA the final step in the process awaits us, turning the DNA into an Embryo! To do this we will need the Cultivator. Using a bucket of milk and our DNA (Yes, the DNA suddenly transformed from a Concavenator to an Acrocanthosaurus in this image. Don't question it) we can place them into the Cultivator like such to get our output item:
+Now that we have our prehistoric DNA the final step in the process awaits us, turning the DNA into an Embryo! To do this we will need the Cultivator. Using [Chicken Extract](https://github.com/RagtimeGal/DnD/wiki/Chicken-Extract) and our DNA (Yes, the DNA suddenly transformed from a Concavenator to an Acrocanthosaurus in this image. Don't question it) we can place them into the Cultivator like such to get our output item:
 
 ![DNA to Egg](https://github.com/RagtimeGal/DnD/raw/main/other/Images/Wiki/cultivator_recipe_example.png)
 
