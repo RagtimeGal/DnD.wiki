@@ -22,7 +22,7 @@ The Cultivator GUI is simple, straightforward, and easy to understand. It looks 
 
 ![Cultivator GUI](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/cultivator_gui.png)
 
-To use the Cultivator simply place a [DNA](https://github.com/RagtimeGal/DnD/wiki/Vial_of_DNA) into the top slot and a **Milk Bucket** into the bottom slot. For more information check the next section of this page on making eggs.
+To use the Cultivator simply place a [DNA](https://github.com/RagtimeGal/DnD/wiki/Vial_of_DNA) into the top slot and [Chicken Extract](https://github.com/RagtimeGal/DnD/wiki/Chicken-Extract) into the bottom slot. For more information check the next section of this page on making eggs.
 
 
 ***
@@ -30,7 +30,7 @@ To use the Cultivator simply place a [DNA](https://github.com/RagtimeGal/DnD/wik
 
 # Making Eggs
 
-As mentioned above the cultivator requires DNA and a Milk Bucket to create an egg. Below is a MOC image of what a recipe in the cultivator should look like, with the Knowledge Book in the image representing the outputted egg item.
+As mentioned above the cultivator requires DNA and Chicken Extract to create an egg. Below is a MOC image of what a recipe in the cultivator should look like, with the Knowledge Book in the image representing the outputted egg item.
 
 ![A moc recipe in the Cultivator](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/cultivator_recipe.png)
 
