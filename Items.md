@@ -5,6 +5,7 @@ This page contains a list of all the items in the pack in alphabetical order, wi
 * [Ankylosaurid Osteoderm](https://github.com/RagtimeGal/DnD/wiki/Ankylosaurid-Osteoderm)
 * [Apex Tooth](https://github.com/RagtimeGal/DnD/wiki/Apex-Tooth)
 * [Brush](https://github.com/RagtimeGal/DnD/wiki/Brush)
+* [Chicken Extract](https://github.com/RagtimeGal/DnD/wiki/Chicken-Extract)
 * [Chisel](https://github.com/RagtimeGal/DnD/wiki/Chisel)
 * [Computer Chip](https://github.com/RagtimeGal/DnD/wiki/Computer-Chip)
 * [Prehistoric Steak](https://github.com/RagtimeGal/DnD/wiki/Prehistoric-Steak)
