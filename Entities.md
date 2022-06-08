@@ -9,6 +9,7 @@ This page includes lists of all entities in the pack in alphabetical order.
 * [Corythosaurus](https://github.com/RagtimeGal/DnD/wiki/Corythosaruus)
 * [Gallimimus](https://github.com/RagtimeGal/DnD/wiki/Gallimimus)
 * [Pachycephalosaurus](https://github.com/RagtimeGal/DnD/wiki/Pachycephalosaurus)
+* [Triceratops](https://github.com/RagtimeGal/DnD/wiki/Triceratops)
 * [Tyrannosaurus](https://github.com/RagtimeGal/DnD/wiki/Tyrannosaurus)
 
 # List of Avian Dinosaurs
