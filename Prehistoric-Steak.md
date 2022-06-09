@@ -5,7 +5,7 @@ Prehistoric Steak is a new edible item that drops from new prehistoric mobs. Whe
 
 # List of Entities that Drop Prehistoric Steak
 
-* [Acrocanthosarusu](https://github.com/RagtimeGal/DnD/wiki/Acrocanthosaurus)
+* [Acrocanthosaurus](https://github.com/RagtimeGal/DnD/wiki/Acrocanthosaurus)
 * [Ankylosaurus](https://github.com/RagtimeGal/DnD/wiki/Ankylosaurus)
 * [Compsognathus](https://github.com/RagtimeGal/DnD/wiki/Compsognathus)
 * [Concavenator](https://github.com/RagtimeGal/DnD/wiki/Concavenator)
