@@ -17,4 +17,4 @@ Chisels are crafted like so in a [Paleontology Table](https://github.com/Ragtime
 
 # Chiselling
 
-Chisels have the special ability to chisel various blocks. Simply right-clicking the block will chisel it. This function is how [Chiselled Petrified Logs](https://github.com/RagtimeGal/DnD/wiki/Petrified-Log#Chiseled-Petrified-Log) and [Chiselled Petrified Wood](https://github.com/RagtimeGal/DnD/wiki/Petrified-Log#Chiseled-Petrified-Wood) is gotten, however, it also works on vanilla blocks like Stone Bricks, Sandstone, Red Sandstone, Quartz, Deepslate, Blackstone, and Netherbricks.
+Chisels have the special ability to chisel various blocks. Simply right-clicking the block will chisel it. Chisels can be used on Stone Bricks, Sandstone, Red Sandstone, Quartz, Deepslate, Blackstone, and Netherbricks.
