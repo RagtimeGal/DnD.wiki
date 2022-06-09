@@ -12,7 +12,7 @@ Egg Items are a new item that can be gotten from the [Cultivator](https://github
 
 ## Bee
 
-![Image of a Bee Larve](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/bee_larva.png)
+![Image of a Bee Larve](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/bee_ootheca.png)
 
 ## Cave Spider
 
