@@ -24,7 +24,3 @@ Compsognathus can be bucketed, resulting in the Bucket of Compsognathus item.
 
 ![Image of compsognathus egg](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/compsognathus_egg.png)
 ![Image of compsognathus egg block](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/compsognathus_egg_block.png)
-
-# [Fossil](https://github.com/RagtimeGal/DnD/wiki/Fossil)
-
-![Image of compsognathus fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/compsognathus_fossil.png)
