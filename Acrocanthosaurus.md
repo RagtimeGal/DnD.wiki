@@ -25,6 +25,3 @@ Acrocanthosaurus drop [Apex Teeth](https://github.com/RagtimeGal/DnD/wiki/Apex-T
 ![Image of acrocanthosaurus egg](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/acrocanthosaurus_egg.png)
 ![Image of acrocanthosaurus egg block](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/acrocanthosaurus_egg_block.png)
 
-# [Fossil](https://github.com/RagtimeGal/DnD/wiki/Fossil)
-
-![Image of acrocanthosaurus fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/acrocanthosaurus_fossil.png)
