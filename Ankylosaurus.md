@@ -24,7 +24,3 @@ Ankylosaurus drop [Ankylosaurid Osteoderms](https://github.com/RagtimeGal/DnD/wi
 
 ![Image of ankylosaurus egg](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/ankylosaurus_egg.png)
 ![Image of ankylosaurus egg block](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/ankylosaurus_egg_block.png)
-
-# [Fossil](https://github.com/RagtimeGal/DnD/wiki/Fossil)
-
-![Image of ankylosaurus fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/ankylosaurus_fossil.png)
