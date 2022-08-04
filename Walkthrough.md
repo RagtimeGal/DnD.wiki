@@ -40,9 +40,9 @@ Alternatively, we can craft a [Chisel](https://github.com/RagtimeGal/DnD/wiki/Ch
 
 ![The Chisel Recipe](https://github.com/RagtimeGal/DnD/raw/main/other/Images/Wiki/paleontology_table_recipe_chisel.png)
 
-The difference between the Chisel and the Brush is what they can dig up. Chisels are used to extract [Fossils](https://github.com/RagtimeGal/DnD/wiki/Fossil) from sandstone, terracotta, packed ice, and blue ice [Fossil Blocks](https://github.com/RagtimeGal/DnD/wiki/Fossil-Blocks). Brushes are used to extract fossils found in clay and mud Fossil Blocks.
+The difference between the Chisel and the Brush is what they can dig up. Chisels are used to extract [Fossils](https://github.com/RagtimeGal/DnD/wiki/Fossil) from sandstone, terracotta, packed ice, and blue ice [Fossil Blocks](https://github.com/RagtimeGal/DnD/wiki/Fossil-Blocks). Brushes are used to extract fossils found in clay and mud Fossil Blocks. To find these Fossil Bloks you will first have to find a [Formation](https://github.com/RagtimeGal/DnD/wiki/Formation). These structures spawn naturally throughout the world and over time produce Fossil Blocks, typically at a rate of 3 or more Fossil Blocks per in-game day. Find more about how they work on their own page.
 
-More about how Brushes and Chisels operate can be read on their respective pages. You'll find that there are two types of fossils that you discover for each dinosaur, Primary and Secondary fossils. Using 8 Secondary and 1 Primary fossil for a dinosaur you can craft their [Fossil Specimen](https://github.com/RagtimeGal/DnD/wiki/Fossil-Specimen), like so:
+More about how Brushes and Chisels operate can be read on their respective pages too. You'll find that there are two types of fossils that you discover for each dinosaur, Primary and Secondary fossils. Using 8 Secondary and 1 Primary fossil for a dinosaur you can craft their [Fossil Specimen](https://github.com/RagtimeGal/DnD/wiki/Fossil-Specimen), like so:
 
 ![The Fossil Specimen Recipe](https://github.com/RagtimeGal/DnD/raw/main/other/Images/Wiki/paleontology_table_recipe_fossil_specimen_example.png)
 
