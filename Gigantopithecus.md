@@ -4,6 +4,12 @@ Gigantopithecus are a new primate entity. They stand 3 blocks tall and 3 blocks 
 
 Gigantopithecus' food item is bamboo. When fed bamboo they will sit down and munch on it.
 
-# [Frozen Meat](https://github.com/RagtimeGal/DnD/wiki/Frozen-Meat)
+# Fossils
 
-![Image of frozen gigantopithecus meat](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/frozen_gigantopithecus_meat.png)
+Gigantopithecus Primary Fossil. Found in Blue Ice Fossils.
+
+![Image of the Primary Fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/gigantopithecus_primary_fossil.png)
+
+Gigantopithecus Secondary Fossil. Found in Packed Ice Fossils
+
+![Image of the Secondary Fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/gigantopithecus_secondary_fossil.png)
