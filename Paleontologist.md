@@ -20,22 +20,22 @@ Paleontologists sell and buy a variety of Dinos & Dodos items. Their trades are 
 
 ## Apprentice
 
-5-20 Emeralds -> 1 Random Common [Fossil](https://github.com/RagtimeGal/DnD/wiki/Fossil)
+5-20 Emeralds -> 1 Random Secondary [Fossil](https://github.com/RagtimeGal/DnD/wiki/Fossil)
 
-10-25 Emeralds -> 1 Plant Fossil or [Needle](https://github.com/RagtimeGal/DnD/wiki/Needle)
+10-25 Emeralds -> 1 [Needle](https://github.com/RagtimeGal/DnD/wiki/Needle)
 
 ## Journeyman
 
-10-15 Emeralds -> 1 [Petrified Log](https://github.com/RagtimeGal/DnD/wiki/Petrified-Log#Petrified-Log)
+10-15 Emeralds -> 1 [Amber](https://github.com/RagtimeGal/DnD/wiki/Amber)
 
 60-64 Emeralds -> 1 Random Machine
 
 ## Expert
 
-15-40 Emeralds -> 1 Random Rare Fossil
+15-40 Emeralds -> 1 Random Primary Fossil
 
-5-10 Emeralds -> 1 [Amber Block](https://github.com/RagtimeGal/DnD/wiki/Amber-Block#Amber-Block)
+10-5 Emeralds -> 1 [Chicken Extract](https://github.com/RagtimeGal/DnD/wiki/Chicken-Extract)
 
 ## Master
 
-30-40 Emeralds -> Random [Paleontologist Armor](https://github.com/RagtimeGal/DnD/wiki/Paleontology-Armor) Item
+30-40 Emeralds -> Random piece of [Paleontologist Armor](https://github.com/RagtimeGal/DnD/wiki/Paleontology-Armor) or a [Formation Explorer Map](https://github.com/RagtimeGal/DnD/wiki/Formation)
