@@ -16,22 +16,6 @@ The Modifier is crafted like so in the [Paleontology Table](https://github.com/R
 ***
 
 
-# Combining Genetic Notes
-
-One of the first uses of the Modifier is combining two Genetic Notes of the same accuracy. This works similarly to the way Enchantments are combined in an anvil, with the two Notes being combined having to be of the same Accuracy. Two Genetic Notes of Accuracy IV will combine into a Genetic Schematic. Genetic Schematics are used in the next Modifier recipe. Below is a few examples of how Notes can be combined in a Modifier.
-
-![Two notes are combined for a better note](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/modifier_recipe_note_plus_note.png)
-
-![Two notes are combined into a schematic](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/modifier_recipe_note_to_schematic.png)
-
-If you can't seem to combine two notes, it's likely because the two are of different accuracies, see below.
-
-![Two notes failing to be combined because one is of higher accuracy](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/modifier_recipe_note_plus_note_broken.png)
-
-
-***
-
-
 # Schematics to DNA
 
 The Modifier can also turn Genetic Schematics into DNA. This works by inserting the Genetic Schematic into the **bottom** slot of the Modifier and a DNA of the **same Identifier** into the **top** slot. This will output a DNA matching the structure and identifier of the Genetic Schematic.
