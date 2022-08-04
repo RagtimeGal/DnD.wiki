@@ -55,7 +55,7 @@ The next step in our process is extracting the information from these specimens 
 
 We can turn these ancient items into [Genetic Schematics](https://github.com/RagtimeGal/DnD/wiki/Genetic-Schematics) using this recipe in the Extractor:
 
-![Recipe for Genetic Note](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/extractor_recipe_fossil_to_note.png)
+![Recipe for Genetic Note](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/extractor_recipe_specimen_to_schematic.png)
 
 ***
 
