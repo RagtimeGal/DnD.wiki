@@ -25,7 +25,3 @@ Tyrannosaurus drop [Apex Teeth](https://github.com/RagtimeGal/DnD/wiki/Apex-Toot
 
 ![Image of tyrannosaurus egg](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/tyrannosaurus_egg.png)
 ![Image of tyrannosaurus egg block](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/tyrannosaurus_egg_block.png)
-
-# [Fossil](https://github.com/RagtimeGal/DnD/wiki/Fossil)
-
-![Image of tyrannosaurus fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/tyrannosaurus_fossil.png)
