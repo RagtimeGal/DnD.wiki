@@ -37,3 +37,7 @@ As mentioned above the cultivator requires DNA and Chicken Extract to create an 
 Below here is an example of a recipe in the Cultivator. Various DNA output various eggs, some mobs like Chickens and Turtles output their vanilla egg items.
 
 ![A recipe in the Cultivator](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/cultivator_recipe_example.png)
+
+There is one exception to requiring Chicken Extract and that is any DNA with the Sculk identifier. DNA with this identifier requires soul sand, like below.
+
+![A recipe in the Cultivator](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/cultivator_recipe_sculk.png)
