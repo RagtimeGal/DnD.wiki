@@ -6,7 +6,7 @@ Corythosaurus' food item is Ferns.
 
 # Fossils
 
-Corythosaurus Primary Fossil. Found in Sandstone Fossils.
+Corythosaurus Primary Fossil. Found in Terracotta Fossils.
 
 ![Image of the Primary Fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/corythosaurus_primary_fossil.png)
 
