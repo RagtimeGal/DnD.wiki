@@ -10,7 +10,7 @@ Fossil Specimens are a new item used to display fossils the player has collected
 
 Fossil Specimens are crafted in the [Paleontology Table](https://github.com/RagtimeGal/DnD/wiki/Paleontology-Table) using any 9 [Fossils](https://github.com/RagtimeGal/DnD/wiki/Fossil), 8 Secondary fossils and 1 Primary fossil each belonging to the same mob, like so:
 
-![Recipe for the Fossil Stand](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/paleontology_table_recipe_fossil_specimen.png)
+![Recipe for the Fossil Specimen](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/paleontology_table_recipe_fossil_specimen.png)
 
 
 ***
