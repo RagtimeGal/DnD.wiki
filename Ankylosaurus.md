@@ -4,6 +4,16 @@ Ankylosaurus are a new non-avian dinosaur entity. The name Ankylosaurus means "f
 
 Ankylosaurus' food item is Ferns.
 
+# Fossils
+
+Ankylosaurus Primary Fossil. Found in Sandstone Fossils.
+
+![Image of the Primary Fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/ankylosaurus_primary_fossil.png)
+
+Ankylosaurus Secondary Fossil. Found in Sandstone Fossils
+
+![Image of the Secondary Fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/ankylosaurus_secondary_fossil.png)
+
 # Related Item
 
 Ankylosaurus drop [Ankylosaurid Osteoderms](https://github.com/RagtimeGal/DnD/wiki/Ankylosaurid-Osteoderm) when they grow up into adults.
