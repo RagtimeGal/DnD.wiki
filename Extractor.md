@@ -30,6 +30,6 @@ Within the Extractor you can extract DNA from Needles and various plants. Simply
 
 # Genetic Schematics
 
-The Extractor can also extract the anatomical structure of Fossil Specimen, turning them into [Genetic Schematics](https://github.com/RagtimeGal/DnD/wiki/Genetic-Note). Simply insert the Specimen into the top slot and a book into the bottom slot and a Genetic Schematic will be outputted. See below for examples of what this should look like.
+The Extractor can also extract the anatomical structure of Fossil Specimen, turning them into [Genetic Schematics](https://github.com/RagtimeGal/DnD/wiki/Genetic-Schematics). Simply insert the Specimen into the top slot and a book into the bottom slot and a Genetic Schematic will be outputted. See below for examples of what this should look like.
 
 ![Recipe of a fossil being turned into a Genetic Note](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/extractor_recipe_specimen_to_schematic.png)
