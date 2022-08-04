@@ -4,6 +4,16 @@ Compsognathus are a new non-avian dinosaur entity. The name Compsognathus means 
 
 Compsognathus' food item is Raw Pork.
 
+# Fossils
+
+Compsognathus Primary Fossil. Found in Sandstone Fossils.
+
+![Image of the Primary Fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/compsognathus_primary_fossil.png)
+
+Compsognathus Secondary Fossil. Found in Terracotta Fossils
+
+![Image of the Secondary Fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/compsognathus_secondary_fossil.png)
+
 # Related Item
 
 Compsognathus can be bucketed, resulting in the Bucket of Compsognathus item.
