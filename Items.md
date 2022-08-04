@@ -15,7 +15,7 @@ This page contains a list of all the items in the pack in alphabetical order, wi
 * [Fossil Specimen](https://github.com/RagtimeGal/DnD/wiki/Fossil-Specimen)
 * [Genetic Schematic](https://github.com/RagtimeGal/DnD/wiki/Genetic-Schematics)
 * [Monster Vat](https://github.com/RagtimeGal/DnD/wiki/Monster-Vat)
-* [Needle](https://github.com/RagtimeGal/DnD/wiki/Needle)
+* [Syringe](https://github.com/RagtimeGal/DnD/wiki/Syringe)
 * [Osteoderm Chestplate](https://github.com/RagtimeGal/DnD/wiki/Osteoderm-Chestplate)
 * [Paleontologist Armor](https://github.com/RagtimeGal/DnD/wiki/Paleontology-Armor)
 * [Tooth Club](https://github.com/RagtimeGal/DnD/wiki/Tooth-Club)
