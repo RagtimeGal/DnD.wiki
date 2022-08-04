@@ -19,7 +19,3 @@ Pachycephalosaurus Secondary Fossil. Found in Clay Fossils
 
 ![Image of pachycephalosaurus egg](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/pachycephalosaurus_egg.png)
 ![Image of pachycephalosaurus egg block](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/pachycephalosaurus_egg_block.png)
-
-# [Fossil](https://github.com/RagtimeGal/DnD/wiki/Fossil)
-
-![Image of pachycephalosaurus fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/pachycephalosaurus_fossil.png)
