@@ -14,7 +14,7 @@ This page contains a list of all the items in the pack in alphabetical order, wi
 * [Fossil](https://github.com/RagtimeGal/DnD/wiki/Fossil)
 * [Fossil Stand](https://github.com/RagtimeGal/DnD/wiki/Fossil-Stand)
 * [Frozen Meat](https://github.com/RagtimeGal/DnD/wiki/Frozen-Meat)
-* [Genetic Note/Schematic](https://github.com/RagtimeGal/DnD/wiki/Genetic-Note)
+* [Genetic Schematic](https://github.com/RagtimeGal/DnD/wiki/Genetic-Schematics)
 * [Monster Vat](https://github.com/RagtimeGal/DnD/wiki/Monster-Vat)
 * [Needle](https://github.com/RagtimeGal/DnD/wiki/Needle)
 * [Osteoderm Chestplate](https://github.com/RagtimeGal/DnD/wiki/Osteoderm-Chestplate)
