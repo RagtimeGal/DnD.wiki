@@ -1,4 +1,4 @@
-The Modifier is a new crafting station and the third one used in the process of bringing back prehistoric flora and fauna. The modifier is used to combine [Genetic Notes](https://github.com/RagtimeGal/DnD/wiki/Genetic-Note) into [Genetic Schematics](https://github.com/RagtimeGal/DnD/wiki/Genetic-Note), genetically modify DNA, and turn Genetic Schematics into DNA.
+The Modifier is a new crafting station and the third one used in the process of bringing back prehistoric flora and fauna. The modifier is used to genetically modify DNA, and turn Genetic Schematics into DNA.
 
 ![The Modifier](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/modifier.png)
 
