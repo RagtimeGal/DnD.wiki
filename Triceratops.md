@@ -4,6 +4,17 @@ Triceratops are a new non-avian dinosaur entity. The name Triceratops means "thr
 
 Tyrannosaurus' food item is Fern.
 
+# Fossils
+
+Triceratops Primary Fossil. Found in Sandstone Fossils.
+
+![Image of the Primary Fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/triceratops_primary_fossil.png)
+
+Triceratops Secondary Fossil. Found in Clay Fossils
+
+![Image of the Secondary Fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/triceratops_secondary_fossil.png)
+
+
 # [Egg](https://github.com/RagtimeGal/DnD/wiki/Egg-Block)
 
 ![Image of triceratops egg](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/triceratops_egg.png)
