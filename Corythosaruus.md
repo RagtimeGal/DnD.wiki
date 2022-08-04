@@ -19,7 +19,3 @@ Corythosaurus Secondary Fossil. Found in Mud Fossils
 
 ![Image of corythosaurus egg](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/corythosaurus_egg.png)
 ![Image of corythosaurus egg block](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/corythosaurus_egg_block.png)
-
-# [Fossil](https://github.com/RagtimeGal/DnD/wiki/Fossil)
-
-![Image of corythosaurus fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/corythosaurus_fossil.png)
