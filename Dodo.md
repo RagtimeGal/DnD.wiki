@@ -18,7 +18,3 @@ Dodo Secondary Fossil. Found in Packed Ice Fossils
 # [Egg](https://github.com/RagtimeGal/DnD/wiki/Egg)
 
 ![Image of dodo egg](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/dodo_egg.png)
-
-# [Frozen Meat](https://github.com/RagtimeGal/DnD/wiki/Frozen-Meat)
-
-![Image of frozen dodo meat](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/frozen_dodo_meat.png)
