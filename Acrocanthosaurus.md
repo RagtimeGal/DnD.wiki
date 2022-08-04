@@ -4,6 +4,16 @@ Acrocanthosaurus are a new non-avian dinosaur entity. The name Acrocanthosaurus 
 
 Acrocanthosaurus' food item is Raw Beef.
 
+# Fossils
+
+Acrocanthosaurus Primary Fossil
+
+![Image of an Apex Tooth](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/acrocanthosaurus_primary_fossil.png)
+
+Acrocanthosaurus Secondary Fossil
+
+![Image of an Apex Tooth](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/acrocanthosaurus_secondary_fossil.png)
+
 # Related Item
 
 Acrocanthosaurus drop [Apex Teeth](https://github.com/RagtimeGal/DnD/wiki/Apex-Tooth) when they grow up into adults.
