@@ -1,4 +1,4 @@
-The Extractor is a new crafting station and the second one used in the process of bringing back prehistoric flora and fauna. It is used to extract DNA from [Needles](https://github.com/RagtimeGal/DnD/wiki/Needle) and plant matter. It is also used to extract the Structure of [Fossil Specimens](https://github.com/RagtimeGal/DnD/wiki/Fossil-Specimen).
+The Extractor is a new crafting station and the second one used in the process of bringing back prehistoric flora and fauna. It is used to extract DNA from [Syringes](https://github.com/RagtimeGal/DnD/wiki/Syringe) and plant matter. It is also used to extract the Structure of [Fossil Specimens](https://github.com/RagtimeGal/DnD/wiki/Fossil-Specimen).
 
 ![The Extractor](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/extractor.png)
 
@@ -18,7 +18,7 @@ The Extractor is crafted like so in the [Paleontology Table](https://github.com/
 
 # Extracting DNA
 
-Within the Extractor you can extract DNA from Needles and various plants. Simply insert the plant or Needle into the Extractor's top slot along with an empty bottle in the bottom slot and the output will be the DNA. See the below images for an example of what this should look like. 
+Within the Extractor you can extract DNA from Syringes and various plants. Simply insert the plant or Syringe into the Extractor's top slot along with an empty bottle in the bottom slot and the output will be the DNA. See the below images for an example of what this should look like. 
 
 ![Recipe of a plant having its DNA extracted](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/extractor_recipe_plant_to_dna_example.png)
 
