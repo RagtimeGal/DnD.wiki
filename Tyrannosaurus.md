@@ -4,6 +4,17 @@ Tyrannosaurus are a new non-avian dinosaur entity. The name Tyrannosaurus Rex me
 
 Tyrannosaurus' food item is Raw Beef.
 
+# Fossils
+
+Tyrannosaurus Primary Fossil. Found in Sandstone Fossils.
+
+![Image of the Primary Fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/tyrannosaurus_primary_fossil.png)
+
+Tyrannosaurus Secondary Fossil. Found in Clay Fossils
+
+![Image of the Secondary Fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/tyrannosaurus_secondary_fossil.png)
+
+
 # Related Item
 
 Tyrannosaurus drop [Apex Teeth](https://github.com/RagtimeGal/DnD/wiki/Apex-Tooth) when they grow up into adults.
