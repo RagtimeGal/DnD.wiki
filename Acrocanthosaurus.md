@@ -6,13 +6,13 @@ Acrocanthosaurus' food item is Raw Beef.
 
 # Fossils
 
-Acrocanthosaurus Primary Fossil
+Acrocanthosaurus Primary Fossil. Found in Sandstone Fossils.
 
-![Image of an Apex Tooth](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/acrocanthosaurus_primary_fossil.png)
+![Image of the Primary Fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/acrocanthosaurus_primary_fossil.png)
 
-Acrocanthosaurus Secondary Fossil
+Acrocanthosaurus Secondary Fossil. Found in Mud Fossils
 
-![Image of an Apex Tooth](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/acrocanthosaurus_secondary_fossil.png)
+![Image of the Secondary Fossil](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/acrocanthosaurus_secondary_fossil.png)
 
 # Related Item
 
