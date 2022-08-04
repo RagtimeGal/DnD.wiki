@@ -40,45 +40,28 @@ Alternatively, we can craft a [Chisel](https://github.com/RagtimeGal/DnD/wiki/Ch
 
 ![The Chisel Recipe](https://github.com/RagtimeGal/DnD/raw/main/other/Images/Wiki/paleontology_table_recipe_chisel.png)
 
-The difference between the Chisel and the Brush is what they can dig up. Brushes are used in sand and gravel to extract [Fossils](https://github.com/RagtimeGal/DnD/wiki/Fossil) while Chisels are used on blue ice and packed ice for [Frozen Meats](https://github.com/RagtimeGal/DnD/wiki/Frozen-Meat).
+The difference between the Chisel and the Brush is what they can dig up. Chisels are used to extract [Fossils](https://github.com/RagtimeGal/DnD/wiki/Fossil) from sandstone, terracotta, packed ice, and blue ice [Fossil Blocks](https://github.com/RagtimeGal/DnD/wiki/Fossil-Blocks). Brushes are used to extract fossils found in clay and mud Fossil Blocks.
 
-More about how Brushes and Chisels operate can be read on their wiki page, the same goes for how the accuracy of Fossils and Frozen Meats works.
+More about how Brushes and Chisels operate can be read on their respective pages. You'll find that there are two types of fossils that you discover for each dinosaur, Primary and Secondary fossils. Using 8 Secondary and 1 Primary fossil for a dinosaur you can craft their [Fossil Specimen](https://github.com/RagtimeGal/DnD/wiki/Fossil-Specimen), like so:
+
+![The Fossil Specimen Recipe](https://github.com/RagtimeGal/DnD/raw/main/other/Images/Wiki/paleontology_table_recipe_fossil_specimen_example.png)
+
 
 ***
 
 # The Extractor
 
-The next step in our process is extracting the information these precious ancient items give us and turning it into computer data to modify DNA. We can do this using the Extractor by turning Fossils and Frozen Meats into [Genetic Notes/Schematics](https://github.com/RagtimeGal/DnD/wiki/Genetic-Note).
+The next step in our process is extracting the information from these specimens and turning them into schematics used to modify DNA. We can do this using the Extractor.
 
-We can turn these ancient items into Genetic Notes/Schematics using this recipe in the Extractor:
+We can turn these ancient items into [Genetic Schematics](https://github.com/RagtimeGal/DnD/wiki/Genetic-Schematics) using this recipe in the Extractor:
 
 ![Recipe for Genetic Note](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Wiki/extractor_recipe_fossil_to_note.png)
-
-If your Fossil or Frozen Meat has an accuracy below five then it will give you a Genetic Note, however, if its accuracy is five then it will give you a Genetic Schematic. This will be vital for later.
 
 ***
 
 # The Modifier
 
-The Modifier contains the next two steps for our process, combining Genetic Notes into Genetic Schematics and modifying DNA using Schematics.
-
-## Combining Notes into Schematics
-
-This step can be skipped if your Fossil or Frozen Meat had an accuracy of five and thus gave you a Genetic Schematic, however, if it gave you a Genetic Note then we'll have to keep moving on with this step.
-
-In order for us to modify a DNA into that of one of our ancient organisms, we'll need to convert our Genetic Note into a Genetic Schematic. To do this we'll need two of the exact same Genetic Notes, EG. two [Concavenator](https://github.com/RagtimeGal/DnD/wiki/Concavenator) notes with an accuracy of two. To combine them simply place them into the Modifier like thus:
-
-![Two notes being combined](https://github.com/RagtimeGal/DnD/raw/main/other/Images/Wiki/modifier_recipe_note_plus_note.png)
-
-Alternatively, if your notes both have an accuracy level of four then they will output as a Genetic Schematic, like thus:
-
-![Two notes combining into a schematic](https://github.com/RagtimeGal/DnD/raw/main/other/Images/Wiki/modifier_recipe_note_to_schematic.png)
-
-If your two notes are not of the same structure, identifier, and accuracy they will not combine. Neither will they combine if they are both Genetic Schematics.
-
-## Modifying DNA using Schematics
-
-Now that you have a Genetic Schematic we can get around to turning that into DNA. To start you're going to need a [Needle](https://github.com/RagtimeGal/DnD/wiki/Needle), which is crafted like such using a glass pane and 4 iron nuggets:
+Now that you have a Genetic Schematic we can get around to turning that into DNA. To start you're going to need a [Syringe](https://github.com/RagtimeGal/DnD/wiki/Syringe), which is crafted like such using a glass pane and 4 iron nuggets:
 
 ![Needle Recipe](https://github.com/RagtimeGal/DnD/raw/main/other/Images/Wiki/paleontology_table_recipe_needle.png)
 
@@ -98,4 +81,4 @@ Now that we have our prehistoric DNA the final step in the process awaits us, tu
 
 ![DNA to Egg](https://github.com/RagtimeGal/DnD/raw/main/other/Images/Wiki/cultivator_recipe_example.png)
 
-And there you have it! You have gone from a measly Fossil or Frozen Meat all the way to an Egg or Embryo!
+And there you have it! You have gone from a measly Fossil all the way to an Egg or Embryo!
