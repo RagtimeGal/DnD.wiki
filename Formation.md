@@ -1,6 +1,6 @@
 Formations are new structures that generate in Dinos & Dodos. Formations are where you can find [Fossil Blocks](https://github.com/RagtimeGal/DnD/wiki/Fossil-Block). The new [Paleontologist](https://github.com/RagtimeGal/DnD/wiki/Paleontologist) villager profession can sell Formation Explorer Maps instead of [paleontologist armor](https://github.com/RagtimeGal/DnD/wiki/Paleontology-Armor) as their final trade.
 
-![A Fossil Formation](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Download%20Pages/fossil_formation.png)
+![An Arid Fossil Formation](https://github.com/RagtimeGal/DnD/blob/main/other/Images/Download%20Pages/formation.png)
 
 There are three types of Fossil Formations that can generate and they each generate in different biomes. Arid formations which generate in deserts and mesas, Frigid formations that generate in cold oceans and snowy biomes, and Moist formations which spawn in wet biomes like Swamps and Mangroves.
 
