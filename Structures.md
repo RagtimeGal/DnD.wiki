@@ -1,1 +1,1 @@
-At the moment in Dinos & Dodos there is one structure that can be found, [Fossil Formations](https://github.com/RagtimeGal/DnD/wiki/Fossil-Formation).
+- [Fossil Formations](https://github.com/RagtimeGal/DnD/wiki/Fossil-Formation).
