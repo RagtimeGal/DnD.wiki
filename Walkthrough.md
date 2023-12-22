@@ -10,6 +10,4 @@ Once you have succesfully crafted a Heavy Workbench the next step is crafting a 
 
 ![Sequencer crafting recipe.](https://raw.githubusercontent.com/RagtimeGal/DnD/main/other/Images/Wiki/recipes/heavy_workbench_sequencer.png)
 
-# Cloning
-
-# Prehistoric Party
+From here, cloning mobs or bringing back prehistoric mobs is relatively simple. Using the syringe and with a [glass bottle](https://minecraft.wiki/w/Glass_Bottle) in your inventory you may approach any living entity and right-click them, extracting a [Vial](https://github.com/RagtimeGal/DnD/wiki/Vial-of-DNA) of their DNA, assuming the available [gamerules](https://github.com/RagtimeGal/DnD/wiki/Gamerules) permit it.
