@@ -1,10 +1,10 @@
 This is the walkthrough page of the Dinos & Dodos wiki. It is a short overview of many of the features of the data pack which is intended to help players get started with cloning and reviving their prehistoric companions. The process of bringing back prehistoric life is relatively straightforward and simple. 
 # Basics
-To start you will need to craft the [Heavy Workbench](https://smithed.net/packs/crafter). This can be crafted inside of the [Crafting Table](https://minecraft.wiki/w/Crafting_table) using 5 [Logs](https://minecraft.wiki/w/Log), 3 [Smooth Stone](https://minecraft.wiki/w/Smooth_Stone), and a Crafting Table.
+To start you will need to craft the [heavy workbench](https://smithed.net/packs/crafter). This can be crafted inside of the [crafting table](https://minecraft.wiki/w/Crafting_table) using 5 [logs](https://minecraft.wiki/w/Log), 3 [smooth stone](https://minecraft.wiki/w/Smooth_Stone), and a crafting table.
 
 ![Heavy Workbench crafting recipe.](https://raw.githubusercontent.com/RagtimeGal/DnD/main/other/Images/Wiki/recipes/crafting_table_heavy_workbench.png)
 
-Once you have succesfully crafted a Heavy Workbench the next step is crafting a [Syringe](https://github.com/RagtimeGal/DnD/wiki/Syringe) and [Sequencer](https://github.com/RagtimeGal/DnD/wiki/Sequencer). Syringes and sequencers can be crafted as shown below:
+Once you have succesfully crafted a Heavy Workbench the next step is crafting a [syringe](https://github.com/RagtimeGal/DnD/wiki/Syringe) and [sequencer](https://github.com/RagtimeGal/DnD/wiki/Sequencer). The two items may be crafted using the recipes shown below. Syringes require two [iron nuggets](https://minecraft.wiki/w/Iron_Nugget) and a [iron ingot](https://minecraft.wiki/w/Iron_Ingot) whilst sequencers require a small host of items, including [blocks of quartz](https://minecraft.wiki/w/Block_of_Quartz), [diamonds](https://minecraft.wiki/w/Diamond), [redstone dust](https://minecraft.wiki/w/Redstone_dust), and logs.
 
 ![Syringe crafting recipe.](https://raw.githubusercontent.com/RagtimeGal/DnD/main/other/Images/Wiki/recipes/heavy_workbench_syringe.png)
 
