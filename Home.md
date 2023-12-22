@@ -1,11 +1,8 @@
 # About Dinos & Dodos
-Welcome to the official Dinos & Dodos wiki, your go-to place for everything Dinos & Dodos! Don't know how to play the pack or start? Look no further than the [Walkthrough page](https://github.com/RagtimeGal/DnD/wiki/Walkthrough)!
+Welcome to the official Dinos & Dodos wiki, the go-to place for everything Dinos & Dodos! Dinos & Dodos is a datapack focused on adding scientifically accurate prehistoric flora and fauna which can be brought back to life through the process of genetic engineering.
 
-Looking to find a specific item, block, or mob? Check out the sidebar for more pages!
+Not sure how to start and want to know how to bring back your prehistoric companions? Look no further than the [walkthrough](https://github.com/RagtimeGal/DnD/wiki/Walkthrough) page. Interested in more specific information regarding entities, blocks, items, or mechanics? Turn your head towards the sidebar!
 
-# Download
-Looking to download Dinos & Dodos? Check out one of the many sites where it can be found!
-
-* [Planet Minecraft](https://www.planetminecraft.com/project/dinos-amp-dodos/)
-* [Datapack Center](https://datapackcenter.com/projects/dinos-dodos.288/)
-* [Curseforge](https://minecraft.curseforge.com/projects/dinos-dodos)
+# Links
+[Discord](https://discord.gg/qawUwZK)
+[Smithed](https://smithed.net/packs/dnd)
