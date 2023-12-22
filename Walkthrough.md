@@ -33,3 +33,11 @@ Fossils come in two varities, trace fossils, and primary fossils. You can tell t
 
 - For animal fossils, trace fossils are called "(animal) Trace Fossil", and primary fossils are given custom descriptors. For example, "Sniffer Trace Fossil" is the trace fossil of the [sniffer](https://minecraft.wiki/w/Sniffer), but "Sniffer Skull Fossil" is the primary fossil.
 - For plant fossils, trace fossils are named after the plants seed, so "(plant seed) Fossil", but for their primary fossils they are named after the plant itself. For example, "Pitcher Pod Fossil" is the trace fossil for [pitcher plants](https://minecraft.wiki/w/Pitcher_Plant), but "Pitcher Plant Fossil" is the primary.
+
+# Revival
+
+Once you have obtained a primary fossil you may return to the sequencer and use the fossil to bring back the corresponding animal or plant of the primary fossil. Regardless of whether the fossil belongs to a plant or animal or what animal or plant it may be the process is indistinguishable. Following the previous slots we had setup in the sequencer you may shift-click the primary fossil into its correct slot, which assuming milk and DNA is inputted, will output the [egg or seed item](https://github.com/RagtimeGal/DnD/wiki/Egg-Items) of the corresponding animal or plant.
+
+![Bringing a dinosaur back to life](https://raw.githubusercontent.com/RagtimeGal/DnD/main/other/Images/Wiki/recipes/sequencer_normal_output_gif.gif)
+
+That marks the completion of bringing back to life your chosen prehistoric flora or fauna.
