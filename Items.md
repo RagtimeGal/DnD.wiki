@@ -6,7 +6,7 @@
 - [Fossil Specimen(s)](https://github.com/RagtimeGal/DnD/wiki/Fossil-Specimen)
 - [Geode](https://github.com/RagtimeGal/DnD/wiki/Geode)
 - [Geological Treasures](https://github.com/RagtimeGal/DnD/wiki/Geological-Treasures)
-- [Prehistoric Steak(s)](https://github.com/RagtimeGal/DnD/wiki/Prehistoric-Steak)
+- [Prehistoric Steak](https://github.com/RagtimeGal/DnD/wiki/Prehistoric-Steak)
 - [Shattered Clockwork](https://github.com/RagtimeGal/DnD/wiki/Shattered-Clockwork)
 - [Syringe](https://github.com/RagtimeGal/DnD/wiki/Syringe)
 - [DNA Vial(s)](https://github.com/RagtimeGal/DnD/wiki/Vial-of-DNA)
