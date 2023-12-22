@@ -1,1 +1,0 @@
-- [Fossil Formations](https://github.com/RagtimeGal/DnD/wiki/Fossil-Formation).
